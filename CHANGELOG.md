@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **The licence is now AGPL-3.0.** Anyone who runs a changed copy for others over a network must share their changes.
+
 ## 0.2.0 (2026-10-15)
 
 The same program under the name nearly every Prometheus exporter goes by: leontp-metrics is now leontp-exporter. What it reports is unchanged, but a setup made for 0.1 has to be changed to run it.
