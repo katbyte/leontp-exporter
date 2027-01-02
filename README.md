@@ -87,6 +87,13 @@ or
 brew install katbyte/tap/leontp-exporter
 ```
 
+Every release is signed with cosign and carries a record of how it was built. To check a download, or the image:
+
+```bash
+gh attestation verify leontp-exporter_*_linux_amd64.tar.gz --repo katbyte/leontp-exporter
+gh attestation verify oci://ghcr.io/katbyte/leontp-exporter:latest --repo katbyte/leontp-exporter
+```
+
 ## Configuration
 
 All options can be passed as command-line flags, environment variables, or via a configuration file.

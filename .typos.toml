@@ -27,6 +27,8 @@ locale = "en"
 # linter names
 decorder = "decorder"
 importas = "importas"
+# the file a release's build record is published in
+intoto = "intoto"
 
 [default.extend-identifiers]
 # the maker's script's own name for the serial number, quoted in api-defs
